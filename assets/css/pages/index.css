@@ -832,7 +832,11 @@
    quitte le haut de page, il reste dans le menu, et les espaces se resserrent. */
 @media (max-width: 767px) {
   .hero__texte .hero-ident { display: none; }
-  .hero { padding-bottom: 34px; }
+  /* Le haut de page est aere : a l ouverture, on voit le formulaire jusqu au
+     champ « Nom / Societe » (demande du proprietaire, 29 novembre 2026). */
+  .hero { padding-top: 60px; padding-bottom: 56px; }
+  .hero__texte h1 { margin-bottom: 26px; }
+  .hero__texte .hero__lead { margin-bottom: 26px; }
   .hero__texte .hero-confiance { padding: 4px 14px; row-gap: 2px; margin-bottom: 0; }
   .hero__photo figcaption { bottom: 6px; }
   .devis-section { padding-top: 16px; }
