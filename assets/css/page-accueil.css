@@ -143,68 +143,6 @@
 
   .hero__visual-badge span { font-size: 0.82rem; color: var(--muted); }
 
-  .trust-strip {
-    max-width: 1180px;
-    margin: 0 auto;
-    padding: 8px 20px clamp(48px, 7vw, 88px);
-    display: grid;
-    gap: 32px;
-  }
-
-  @media (min-width: 960px) {
-    .trust-strip { grid-template-columns: 1fr 1fr; align-items: start; gap: 56px; }
-  }
-
-  .trust-strip__stats {
-    display: grid;
-    grid-template-columns: repeat(3, auto);
-    gap: 16px 20px;
-    min-width: 0;
-  }
-
-  .trust-strip__stat-num { font-family: var(--font-heading); font-weight: 800; font-size: 1.5rem; color: var(--ink); }
-
-  .trust-strip__stat-label { font-size: 0.82rem; color: #475569; margin-top: 2px; }
-
-  /* Les noms de departement ne doivent pas se couper sur leur propre trait
-     d'union : a 360 px « Corse-du-Sud » cassait en « Corse-du- » / « Sud ».
-     Le retour a la ligne ne reste possible qu'aux espaces. */
-  .trust-strip__stat-label span { white-space: nowrap; }
-
-
-  .trust-strip__visual {
-    position: relative;
-    background: linear-gradient(135deg, #1A4DFB 0%, #0F37BE 100%);
-    border-radius: 24px;
-    padding: 32px;
-    color: #fff;
-    box-shadow: 0 24px 60px rgba(46, 99, 204, 0.28);
-    min-width: 0;
-  }
-
-  .trust-strip__visual h3 { font-family: var(--font-heading); font-weight: 700; font-size: 1.15rem; margin: 0 0 18px; }
-
-  .trust-strip__list { list-style: none; margin: 0 0 24px; padding: 0; display: grid; gap: 12px; }
-
-  .trust-strip__list li {
-    display: flex; align-items: center; gap: 10px;
-    font-family: var(--font-body); font-weight: 600; font-size: 0.94rem;
-    background: rgba(255,255,255,0.12);
-    padding: 12px 14px; border-radius: 12px;
-  }
-
-  .trust-strip__list svg { flex-shrink: 0; }
-
-  .trust-strip__badge {
-    background: #fff; color: var(--ink); border-radius: 14px; padding: 16px 18px;
-    display: flex; align-items: center; gap: 12px;
-  }
-
-  .trust-strip__badge strong { font-family: var(--font-heading); font-size: 0.95rem; display: block; }
-
-  .trust-strip__badge span { font-size: 0.82rem; color: var(--muted); }
-
-
 .combined-wrapper * { box-sizing: border-box; }
 
 
@@ -281,21 +219,6 @@
   outline: 2px solid var(--primary-blue);
   outline-offset: 2px;
 }
-
-
-.card-visual-header {
-  width: 100%;
-  height: 80px;
-  background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
-  border-radius: 10px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 14px;
-}
-
-
-.card-visual-header svg { width: 42px; height: 42px; stroke: var(--primary-blue); }
 
 
 .card-cta-banner {

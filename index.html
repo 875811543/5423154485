@@ -38,7 +38,8 @@
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter-latin-400-normal.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/poppins-latin-800-normal.woff2" crossorigin>
 
-  <link rel="preload" as="image" href="images/interventions/technicien-masque-protection-combinaison-charpente.avif" type="image/avif">
+  <link rel="preload" as="image" href="images/interventions/fond-accueil-injection-termites-chiatra-760.avif" type="image/avif" media="(max-width: 767px)">
+  <link rel="preload" as="image" href="images/interventions/fond-accueil-injection-termites-chiatra.avif" type="image/avif" media="(min-width: 768px)">
   <link rel="stylesheet" href="assets/css/global.css?v=a992d986">
 
   <!-- Schema.org : Organization -->
@@ -233,9 +234,9 @@
 }
   </script>
 
-  <link rel="stylesheet" href="assets/css/page-accueil.css?v=290864dc">
+  <link rel="stylesheet" href="assets/css/page-accueil.css?v=c0c7b837">
   <link rel="stylesheet" href="assets/css/form.css?v=009470de">
-  <link rel="stylesheet" href="assets/css/pages/index.css?v=3f438654">
+  <link rel="stylesheet" href="assets/css/pages/index.css?v=e7315484">
 
 </head>
 <body>
@@ -416,8 +417,8 @@
 
 
 <section class="hero">
-  <div class="hero__inner hero__inner--single">
-    <div>
+  <div class="hero__inner">
+    <div class="hero__texte">
       <p class="hero__badges">
         <span class="hero__eyebrow">Intervention 7j/7 en Corse</span>
       </p>
@@ -425,14 +426,6 @@
       <p class="hero__lead" id="page-lead">
         Termites, rats, cafards, guêpes et frelons&nbsp;: particuliers, professionnels et collectivités, de Bastia à Bonifacio.
       </p>
-      <a class="hero-urgence" href="guepes-et-frelons">
-        <span class="hero-urgence__icone"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
-        <span class="hero-urgence__texte">
-          <strong class="hero-urgence__titre">Nid de guêpes ou de frelons&nbsp;?</strong>
-          <span class="hero-urgence__detail">Intervention en urgence sous 24&nbsp;h</span>
-        </span>
-        <svg class="hero-urgence__chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>
-      </a>
       <div class="hero-confiance">
         <a class="hero-confiance__avis" href="https://www.google.com/maps/place/?cid=6330082989377733098" target="_blank" rel="noopener" aria-label="5,0 · 25 avis sur Google">
           <picture>
@@ -444,8 +437,20 @@
         </a>
         <span class="hero-confiance__certi"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Certifié Certibiocide</span>
       </div>
-        <p class="hero-ident"><a class="btn-secondaire" href="identifier-nuisible"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4.35-4.35"/></svg>Identifier un nuisible gratuitement</a></p>
+      <a class="hero-urgence" href="guepes-et-frelons">
+        <span class="hero-urgence__icone"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+        <span class="hero-urgence__texte">
+          <strong class="hero-urgence__titre">Nid de guêpes ou de frelons&nbsp;?</strong>
+          <span class="hero-urgence__detail">Intervention en urgence sous 24&nbsp;h</span>
+        </span>
+        <svg class="hero-urgence__chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>
+      </a>
+      <p class="hero-ident"><a class="btn-secondaire" href="identifier-nuisible"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4.35-4.35"/></svg>Identifier un nuisible gratuitement</a></p>
     </div>
+    <figure class="hero__photo">
+      <picture><source media="(max-width: 767px)" srcset="images/interventions/fond-accueil-injection-termites-chiatra-760.avif" type="image/avif"><source media="(max-width: 767px)" srcset="images/interventions/fond-accueil-injection-termites-chiatra-760.webp" type="image/webp"><source srcset="images/interventions/fond-accueil-injection-termites-chiatra.avif" type="image/avif"><source srcset="images/interventions/fond-accueil-injection-termites-chiatra.webp" type="image/webp"><img src="images/interventions/fond-accueil-injection-termites-chiatra.jpg" alt="Technicien Dezinsect Corse réalisant une injection anti-termites en façade" width="1600" height="1200" fetchpriority="high" decoding="async"></picture>
+      <figcaption>Injection anti-termites au pied d’une façade, à Chiatra</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -453,8 +458,8 @@
 <section id="devis" class="devis-section">
   <div class="devis-inner">
     <div class="devis-header">
-      <h2 class="devis-title"><a class="devis-title__lien" href="#nom">Demandez votre devis gratuit</a></h2>
-      <p class="devis-subtitle">Réponse sous 24&nbsp;h.</p>
+      <h2 class="devis-title"><a class="devis-title__lien" href="#nom">Votre devis gratuit</a></h2>
+      <p class="devis-subtitle">Décrivez votre problème, réponse sous 24&nbsp;h.</p>
     </div>
 
 <div class="dezinsect-form-container">
@@ -550,6 +555,110 @@
 </section>
 
 
+<section class="chantiers-accueil" aria-labelledby="chantiers-titre">
+  <h2 id="chantiers-titre">Sur nos chantiers en Corse</h2>
+  <div class="chantiers-accueil__grille">
+    <figure>
+      <picture><source srcset="images/chantiers/termites-lecci-cordonnets-mur-plinthe.avif" type="image/avif"><source srcset="images/chantiers/termites-lecci-cordonnets-mur-plinthe.webp" type="image/webp"><img src="images/chantiers/termites-lecci-cordonnets-mur-plinthe.jpg" alt="Cordonnets de terre de termites sur un mur, au-dessus d'une plinthe, à Lecci, près de Porto-Vecchio" width="720" height="1280" loading="lazy" decoding="async"></picture>
+      <figcaption>Cordonnets de termites sur un mur, à Lecci, près de Porto-Vecchio</figcaption>
+    </figure>
+    <figure>
+      <picture><source srcset="images/chantiers/termites-levie-essaimage-ailes-reserve.avif" type="image/avif"><source srcset="images/chantiers/termites-levie-essaimage-ailes-reserve.webp" type="image/webp"><img src="images/chantiers/termites-levie-essaimage-ailes-reserve.jpg" alt="Termites ailés essaimés sur le sol d'une réserve à Levie" width="900" height="881" loading="lazy" decoding="async"></picture>
+      <figcaption>Essaimage de termites ailés à Levie, en Alta Rocca</figcaption>
+    </figure>
+    <figure>
+      <picture><source srcset="images/chantiers/termites-aleria-stations-murales-dessus-porte.avif" type="image/avif"><source srcset="images/chantiers/termites-aleria-stations-murales-dessus-porte.webp" type="image/webp"><img src="images/chantiers/termites-aleria-stations-murales-dessus-porte.jpg" alt="Deux stations murales posées au-dessus d'une porte à Aléria, sur un linteau marqué par les termites" width="900" height="676" loading="lazy" decoding="async"></picture>
+      <figcaption>Deux stations murales au-dessus d’une porte, à Aléria</figcaption>
+    </figure>
+    <figure>
+      <picture><source srcset="images/interventions/technicien-masque-protection-combinaison-charpente.avif" type="image/avif"><source srcset="images/interventions/technicien-masque-protection-combinaison-charpente.webp" type="image/webp"><img src="images/interventions/technicien-masque-protection-combinaison-charpente.jpg" alt="Technicien Dezinsect Corse équipé pour un traitement en combles" width="675" height="900" loading="lazy" decoding="async"></picture>
+      <figcaption>Équipement de protection pour un traitement en combles</figcaption>
+    </figure>
+  </div>
+  <p class="chantiers-accueil__suite"><a href="chantiers-termites-corse">Voir nos chantiers termites en photos →</a></p>
+</section>
+
+
+<!-- Données structurées GEO / SEO : fusionnées (services + atouts de l'entreprise) -->
+<!-- bloc JSON-LD fusionne dans #organisation -->
+
+
+<div class="combined-wrapper">
+
+  <!-- ===== SECTION 1 : NOS SERVICES ===== -->
+  <section class="services-section">
+
+    <header class="services-header">
+      <span class="sub-tag">Intervention Rapide en Corse</span>
+      <h2>Solutions Anti-Nuisibles <span>Certifiées</span></h2>
+      <p>Dezinsect Corse protège les particuliers, professionnels (HACCP) et collectivités à Bastia, Ajaccio, en <span class="insecable">Haute-Corse</span> et en <span class="insecable">Corse-du-Sud</span>. Évaluation sur place et traitements adaptés à chaque configuration. La Corse étant classée zone à risque termites sur l'intégralité de son territoire, notre <a href="traitement-anti-termites">traitement anti-termites</a> constitue notre activité principale. Dans le Sud aussi, avec le <a href="traitement-termites-porto-vecchio">traitement des termites à Porto-Vecchio</a>. Le détail de <a href="services-anti-nuisibles">toutes nos prestations, nuisible par nuisible</a>, est réuni sur une page unique.</p>
+    </header>
+
+    <div class="services-grid">
+
+      <!-- Carte 1 : Termites -->
+      <article class="service-card">
+        <div class="card-photo"><picture><source srcset="images/interventions/boitier-station-anti-termites-ouvert-galeries.avif" type="image/avif"><source srcset="images/interventions/boitier-station-anti-termites-ouvert-galeries.webp" type="image/webp"><img src="images/interventions/boitier-station-anti-termites-ouvert-galeries.jpg" alt="Cadre de station anti-termites fixé sur une galerie, le long d’un montant de porte" width="901" height="1200" loading="lazy" decoding="async"></picture></div>
+        <span class="card-category-tag">Bois & Charpente</span>
+        <h3><a href="traitement-anti-termites" class="card-title-link">Traitement des Termites</a></h3>
+        <div class="highlight-badge">Visite & Devis Offerts</div>
+        <ul>
+          <li>Inspection complète des structures</li>
+          <li>Barrière anti-termites dans les maçonneries</li>
+          <li>Installation de pièges de détection</li>
+          <li>Contrôle de suivi après traitement</li>
+        </ul>
+      </article>
+
+      <!-- Carte 2 : Guêpes & Frelons -->
+      <article class="service-card">
+        <div class="card-photo"><picture><source media="(max-width: 767px)" srcset="images/interventions/intervention-frelons-tenue-protection-arbre-760.avif" type="image/avif"><source media="(max-width: 767px)" srcset="images/interventions/intervention-frelons-tenue-protection-arbre-760.webp" type="image/webp"><source srcset="images/interventions/intervention-frelons-tenue-protection-arbre-560.avif" type="image/avif"><source srcset="images/interventions/intervention-frelons-tenue-protection-arbre-560.webp" type="image/webp"><img src="images/interventions/intervention-frelons-tenue-protection-arbre-560.jpg" alt="Intervention en tenue de protection intégrale contre un nid de frelons" width="560" height="420" loading="lazy" decoding="async"></picture></div>
+        <span class="card-category-tag">Intervention Urgente 7j/7</span>
+        <h3><a href="guepes-et-frelons" class="card-title-link">Guêpes & Frelons</a></h3>
+        <div class="highlight-badge">Intervention sous 24h</div>
+        <ul>
+          <li>Destruction du nid sur place</li>
+          <li>Accès difficile & grandes hauteurs</li>
+          <li>Sécurisation immédiate du périmètre</li>
+          <li>Produits professionnels certifiés</li>
+        </ul>
+        <a href="guepes-et-frelons" class="card-cta-banner">Voir le service →</a>
+      </article>
+
+      <!-- Carte 3 : Dératisation -->
+      <article class="service-card">
+        <div class="card-photo"><picture><source media="(max-width: 767px)" srcset="images/interventions/pieges-appats-rongeurs-deratisation-760.avif" type="image/avif"><source media="(max-width: 767px)" srcset="images/interventions/pieges-appats-rongeurs-deratisation-760.webp" type="image/webp"><source srcset="images/interventions/pieges-appats-rongeurs-deratisation.avif" type="image/avif"><source srcset="images/interventions/pieges-appats-rongeurs-deratisation.webp" type="image/webp"><img src="images/interventions/pieges-appats-rongeurs-deratisation.jpg" alt="Pièges et postes d'appâtage professionnels anti-rongeurs préparés pour intervention" width="800" height="1065" loading="lazy" decoding="async"></picture></div>
+        <span class="card-category-tag">Conforme Normes HACCP</span>
+        <h3><a href="deratisation" class="card-title-link">Dératisation Rats & Souris</a></h3>
+        <div class="highlight-badge">Contrats Particuliers & Pro</div>
+        <ul>
+          <li>Traitement des rongeurs et mulots</li>
+          <li>Pose de boîtiers sécurisés sous clé</li>
+          <li>Colmatage des points d'accès</li>
+          <li>Suivi réglementaire pour restaurants & hôtels</li>
+        </ul>
+      </article>
+
+      <!-- Carte 4 : Désinsectisation -->
+      <article class="service-card">
+        <div class="card-photo"><picture><source srcset="images/interventions/cafards-ile-rousse-gels-appats-pieges.avif" type="image/avif"><source srcset="images/interventions/cafards-ile-rousse-gels-appats-pieges.webp" type="image/webp"><img src="images/interventions/cafards-ile-rousse-gels-appats-pieges.jpg" alt="Gels appâts, pistolet applicateur et pièges de surveillance contre les cafards" width="1200" height="900" loading="lazy" decoding="async"></picture></div>
+        <span class="card-category-tag">Traitement Anti-Invasion</span>
+        <h3><a href="desinsectisation" class="card-title-link">Cafards, Fourmis & Moustiques</a></h3>
+        <div class="highlight-badge">Effet Choc & Durable</div>
+        <ul>
+          <li><a href="cafards">Traitement des cafards en Corse</a>, blattes & fourmis</li>
+          <li>Pulvérisation & nébulisation</li>
+          <li>Démoustication de jardins et terrasses</li>
+          <li>Agrément Certibiocide</li>
+        </ul>
+      </article>
+
+    </div>
+  </section>
+
+</div>
+
+
 <section class="reviews" id="avis-clients" aria-labelledby="avis-titre">
   <div class="reviews__inner">
 
@@ -642,39 +751,9 @@
 </section>
 
 
-<section class="trust-strip">
-  <div class="trust-strip__stats">
-    <div><div class="trust-strip__stat-num">7j/7</div><div class="trust-strip__stat-label">Intervention rapide</div></div>
-    <div><div class="trust-strip__stat-num">100%</div><div class="trust-strip__stat-label">Certibiocide</div></div>
-    <div><div class="trust-strip__stat-num">2A · 2B</div><div class="trust-strip__stat-label"><span>Haute-Corse</span> et <span>Corse-du-Sud</span></div></div>
-  </div>
-
-  <div class="trust-strip__visual">
-    <h3>Nos interventions les plus demandées</h3>
-    <ul class="trust-strip__list">
-      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2L15 8L22 9L17 14L18 21L12 18L6 21L7 14L2 9L9 8L12 2Z" fill="white"/></svg> Destruction nids de guêpes &amp; frelons</li>
-      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3L20 7V12C20 17 16.5 20.5 12 22C7.5 20.5 4 17 4 12V7L12 3Z" stroke="white" stroke-width="1.8"/></svg> Traitement anti-termites &amp; injection du bâti</li>
-      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="white" stroke-width="1.8"/></svg> <a href="deratisation">Dératisation</a> rats &amp; souris (normes HACCP)</li>
-      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 8C14.2091 8 16 9.79086 16 12C16 14.2091 14.2091 16 12 16C9.79086 16 8 14.2091 8 12C8 9.79086 9.79086 8 12 8Z" stroke="white" stroke-width="1.8"/></svg> Désinsectisation fourmis, cafards &amp; moustiques</li>
-    </ul>
-    <div class="trust-strip__badge">
-      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="#1A4DFB" stroke-width="2"/></svg>
-      <div><strong>Devis gratuit, réponse sous 24 h</strong><span>Réponse rapide, sans engagement</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- Bandeau des qualifications : defilement continu en CSS seul.
-     La piste porte quatre fois la paire de badges pour couvrir les ecrans
-     larges sans vide ; seule la premiere paire est exposee aux lecteurs
-     d'ecran et au clavier, les copies sont aria-hidden et hors tabulation.
-     Ses deux moities sont identiques : la translation de -50 % recolle donc
-     exactement au point de depart, sans saut visible.
-     Sous prefers-reduced-motion, les copies disparaissent et les deux
-     badges restent fixes, centres. -->
+<!-- Qualifications : deux badges fixes (le defilement a ete retire). -->
 <section class="qualifs" aria-label="Nos qualifications">
-  <div class="qualifs__fenetre">
-    <ul class="qualifs__piste">
+  <ul class="qualifs__piste">
       <li class="qualif qualif--certi">
         <svg class="qualif__embleme" width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="16" class="qualif__fond"/><path d="M28 11l14 5.5v10.2c0 9.3-6 16.1-14 18.8-8-2.7-14-9.5-14-18.8V16.5z" class="qualif__trait"/><path d="M21.5 28.5l4.5 4.5 8.5-9" class="qualif__trait"/></svg>
         <span class="qualif__texte"><strong class="qualif__titre">Certibiocide</strong><span class="qualif__detail">Applicateur certifié, catégorie Nuisibles, n° N079373</span></span>
@@ -685,60 +764,8 @@
           <span class="qualif__texte"><strong class="qualif__titre">CACES R482</strong><span class="qualif__detail">Engins de chantier, catégories A, B1, B3, C1, C2, D, E et G</span></span>
         </a>
       </li>
-      <li class="qualif qualif--certi" aria-hidden="true">
-        <svg class="qualif__embleme" width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="16" class="qualif__fond"/><path d="M28 11l14 5.5v10.2c0 9.3-6 16.1-14 18.8-8-2.7-14-9.5-14-18.8V16.5z" class="qualif__trait"/><path d="M21.5 28.5l4.5 4.5 8.5-9" class="qualif__trait"/></svg>
-        <span class="qualif__texte"><strong class="qualif__titre">Certibiocide</strong><span class="qualif__detail">Applicateur certifié, catégorie Nuisibles, n° N079373</span></span>
-      </li>
-      <li class="qualif qualif--caces" aria-hidden="true">
-        <a class="qualif__lien" href="conducteur-engins-caces" tabindex="-1">
-          <svg class="qualif__embleme" width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="16" class="qualif__fond"/><rect x="8" y="37" width="24" height="7" rx="3.5" class="qualif__trait"/><path d="M11 37v-7h17v7" class="qualif__trait"/><path d="M13 30v-6h7l3 6" class="qualif__trait"/><path d="M27 31l9-13 9 8" class="qualif__trait"/><path d="M45 26l1.5 7.5-6.5-1.5z" class="qualif__trait"/></svg>
-          <span class="qualif__texte"><strong class="qualif__titre">CACES R482</strong><span class="qualif__detail">Engins de chantier, catégories A, B1, B3, C1, C2, D, E et G</span></span>
-        </a>
-      </li>
-      <li class="qualif qualif--certi" aria-hidden="true">
-        <svg class="qualif__embleme" width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="16" class="qualif__fond"/><path d="M28 11l14 5.5v10.2c0 9.3-6 16.1-14 18.8-8-2.7-14-9.5-14-18.8V16.5z" class="qualif__trait"/><path d="M21.5 28.5l4.5 4.5 8.5-9" class="qualif__trait"/></svg>
-        <span class="qualif__texte"><strong class="qualif__titre">Certibiocide</strong><span class="qualif__detail">Applicateur certifié, catégorie Nuisibles, n° N079373</span></span>
-      </li>
-      <li class="qualif qualif--caces" aria-hidden="true">
-        <a class="qualif__lien" href="conducteur-engins-caces" tabindex="-1">
-          <svg class="qualif__embleme" width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="16" class="qualif__fond"/><rect x="8" y="37" width="24" height="7" rx="3.5" class="qualif__trait"/><path d="M11 37v-7h17v7" class="qualif__trait"/><path d="M13 30v-6h7l3 6" class="qualif__trait"/><path d="M27 31l9-13 9 8" class="qualif__trait"/><path d="M45 26l1.5 7.5-6.5-1.5z" class="qualif__trait"/></svg>
-          <span class="qualif__texte"><strong class="qualif__titre">CACES R482</strong><span class="qualif__detail">Engins de chantier, catégories A, B1, B3, C1, C2, D, E et G</span></span>
-        </a>
-      </li>
-      <li class="qualif qualif--certi" aria-hidden="true">
-        <svg class="qualif__embleme" width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="16" class="qualif__fond"/><path d="M28 11l14 5.5v10.2c0 9.3-6 16.1-14 18.8-8-2.7-14-9.5-14-18.8V16.5z" class="qualif__trait"/><path d="M21.5 28.5l4.5 4.5 8.5-9" class="qualif__trait"/></svg>
-        <span class="qualif__texte"><strong class="qualif__titre">Certibiocide</strong><span class="qualif__detail">Applicateur certifié, catégorie Nuisibles, n° N079373</span></span>
-      </li>
-      <li class="qualif qualif--caces" aria-hidden="true">
-        <a class="qualif__lien" href="conducteur-engins-caces" tabindex="-1">
-          <svg class="qualif__embleme" width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="16" class="qualif__fond"/><rect x="8" y="37" width="24" height="7" rx="3.5" class="qualif__trait"/><path d="M11 37v-7h17v7" class="qualif__trait"/><path d="M13 30v-6h7l3 6" class="qualif__trait"/><path d="M27 31l9-13 9 8" class="qualif__trait"/><path d="M45 26l1.5 7.5-6.5-1.5z" class="qualif__trait"/></svg>
-          <span class="qualif__texte"><strong class="qualif__titre">CACES R482</strong><span class="qualif__detail">Engins de chantier, catégories A, B1, B3, C1, C2, D, E et G</span></span>
-        </a>
-      </li>
-    </ul>
-  </div>
+  </ul>
 </section>
-
-<section class="why-section">
-  <div class="why-grid">
-    <figure class="media-figure media-figure--r16">
-      <picture><source srcset="images/interventions/technicien-masque-protection-combinaison-charpente.avif" type="image/avif"><source srcset="images/interventions/technicien-masque-protection-combinaison-charpente.webp" type="image/webp"><img src="images/interventions/technicien-masque-protection-combinaison-charpente.jpg" alt="Technicien Dezinsect Corse équipé pour un traitement en combles" width="675" height="900" class="media-figure__img--sm" fetchpriority="high" decoding="async"></picture>
-    </figure>
-    <figure class="media-figure media-figure--r16">
-      <picture><source media="(max-width: 767px)" srcset="images/interventions/intervention-frelons-tenue-protection-arbre-760.avif" type="image/avif"><source media="(max-width: 767px)" srcset="images/interventions/intervention-frelons-tenue-protection-arbre-760.webp" type="image/webp"><source srcset="images/interventions/intervention-frelons-tenue-protection-arbre-560.avif" type="image/avif"><source srcset="images/interventions/intervention-frelons-tenue-protection-arbre-560.webp" type="image/webp"><img src="images/interventions/intervention-frelons-tenue-protection-arbre-560.jpg" alt="Intervention en tenue de protection intégrale contre un nid de frelons" width="560" height="420" loading="lazy" class="media-figure__img--sm"></picture>
-    </figure>
-    <figure class="media-figure media-figure--r16">
-      <picture><source media="(max-width: 767px)" srcset="images/interventions/technicien-injection-traitement-mur-termites-760.avif" type="image/avif"><source media="(max-width: 767px)" srcset="images/interventions/technicien-injection-traitement-mur-termites-760.webp" type="image/webp"><source srcset="images/interventions/technicien-injection-traitement-mur-termites.avif" type="image/avif"><source srcset="images/interventions/technicien-injection-traitement-mur-termites.webp" type="image/webp"><img src="images/interventions/technicien-injection-traitement-mur-termites.jpg" alt="Technicien Dezinsect Corse réalisant une injection anti-termites en façade" width="676" height="900" loading="lazy" class="media-figure__img--sm"></picture>
-    </figure>
-    <figure class="media-figure media-figure--r16">
-      <picture><source srcset="images/interventions/nid-frelons-charpente-toiture.avif" type="image/avif"><source srcset="images/interventions/nid-frelons-charpente-toiture.webp" type="image/webp"><img src="images/interventions/nid-frelons-charpente-toiture.jpg" alt="Nid de frelons localisé sous une charpente en Corse" width="676" height="900" loading="lazy" class="media-figure__img--sm"></picture>
-    </figure>
-  </div>
-</section>
-
-
-<!-- Données structurées GEO / SEO : fusionnées (services + atouts de l'entreprise) -->
-<!-- bloc JSON-LD fusionne dans #organisation -->
 
 
 <div class="combined-wrapper">
@@ -796,96 +823,6 @@
       <a class="appel-devis" href="#dezinsectContactForm">Demander un devis</a>
     </div>
 
-  </section>
-
-  <!-- ===== SECTION 1 : NOS SERVICES ===== -->
-  <section class="services-section">
-
-    <header class="services-header">
-      <span class="sub-tag">Intervention Rapide en Corse</span>
-      <h2>Solutions Anti-Nuisibles <span>Certifiées</span></h2>
-      <p>Dezinsect Corse protège les particuliers, professionnels (HACCP) et collectivités à Bastia, Ajaccio, en <span class="insecable">Haute-Corse</span> et en <span class="insecable">Corse-du-Sud</span>. Évaluation sur place et traitements adaptés à chaque configuration. La Corse étant classée zone à risque termites sur l'intégralité de son territoire, notre <a href="traitement-anti-termites">traitement anti-termites</a> constitue notre activité principale. Dans le Sud aussi, avec le <a href="traitement-termites-porto-vecchio">traitement des termites à Porto-Vecchio</a>. Le détail de <a href="services-anti-nuisibles">toutes nos prestations, nuisible par nuisible</a>, est réuni sur une page unique.</p>
-    </header>
-
-    <div class="services-grid">
-
-      <!-- Carte 1 : Termites -->
-      <article class="service-card">
-        <div class="card-visual-header">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 3L20 7V12C20 17 16.5 20.5 12 22C7.5 20.5 4 17 4 12V7L12 3Z"/>
-            <path d="M9 12L11 14L15 10"/>
-          </svg>
-        </div>
-        <span class="card-category-tag">Bois & Charpente</span>
-        <h3><a href="traitement-anti-termites" class="card-title-link">Traitement des Termites</a></h3>
-        <div class="highlight-badge">Visite & Devis Offerts</div>
-        <ul>
-          <li>Inspection complète des structures</li>
-          <li>Barrière anti-termites dans les maçonneries</li>
-          <li>Installation de pièges de détection</li>
-          <li>Contrôle de suivi après traitement</li>
-        </ul>
-      </article>
-
-      <!-- Carte 2 : Guêpes & Frelons -->
-      <article class="service-card">
-        <div class="card-visual-header">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 2L15 8L22 9L17 14L18 21L12 18L6 21L7 14L2 9L9 8L12 2Z"/>
-          </svg>
-        </div>
-        <span class="card-category-tag">Intervention Urgente 7j/7</span>
-        <h3><a href="guepes-et-frelons" class="card-title-link">Guêpes & Frelons</a></h3>
-        <div class="highlight-badge">Intervention sous 24h</div>
-        <ul>
-          <li>Destruction du nid sur place</li>
-          <li>Accès difficile & grandes hauteurs</li>
-          <li>Sécurisation immédiate du périmètre</li>
-          <li>Produits professionnels certifiés</li>
-        </ul>
-        <a href="guepes-et-frelons" class="card-cta-banner">Voir le service →</a>
-      </article>
-
-      <!-- Carte 3 : Dératisation -->
-      <article class="service-card">
-        <div class="card-visual-header">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"/>
-            <path d="M12 8V12L15 15"/>
-          </svg>
-        </div>
-        <span class="card-category-tag">Conforme Normes HACCP</span>
-        <h3><a href="deratisation" class="card-title-link">Dératisation Rats & Souris</a></h3>
-        <div class="highlight-badge">Contrats Particuliers & Pro</div>
-        <ul>
-          <li>Traitement des rongeurs et mulots</li>
-          <li>Pose de boîtiers sécurisés sous clé</li>
-          <li>Colmatage des points d'accès</li>
-          <li>Suivi réglementaire pour restaurants & hôtels</li>
-        </ul>
-      </article>
-
-      <!-- Carte 4 : Désinsectisation -->
-      <article class="service-card">
-        <div class="card-visual-header">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 8C14.2091 8 16 9.79086 16 12C16 14.2091 14.2091 16 12 16C9.79086 16 8 14.2091 8 12C8 9.79086 9.79086 8 12 8Z"/>
-            <path d="M12 2V4M12 20V22M4.93 4.93L6.34 6.34M17.66 17.66L19.07 19.07M2 12H4M20 12H22"/>
-          </svg>
-        </div>
-        <span class="card-category-tag">Traitement Anti-Invasion</span>
-        <h3><a href="desinsectisation" class="card-title-link">Cafards, Fourmis & Moustiques</a></h3>
-        <div class="highlight-badge">Effet Choc & Durable</div>
-        <ul>
-          <li><a href="cafards">Traitement des cafards en Corse</a>, blattes & fourmis</li>
-          <li>Pulvérisation & nébulisation</li>
-          <li>Démoustication de jardins et terrasses</li>
-          <li>Agrément Certibiocide</li>
-        </ul>
-      </article>
-
-    </div>
   </section>
 
 </div>
