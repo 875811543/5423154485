@@ -767,7 +767,10 @@
 .hero__photo figcaption { position: absolute; z-index: 1; right: 12px; bottom: 8px; left: 12px; font-size: 0.75rem; line-height: 1.4; color: #fff; text-align: right; }
 .hero__texte { text-align: center; position: relative; }
 .hero__texte h1 { color: #fff; }
-.hero__texte h1 span { color: #B8CCFF; }
+/* « Traitement anti-termites » dans le bleu de la marque, a la demande du
+   proprietaire. Pose a meme le fond sombre il tomberait vers 3:1 ; sur une
+   bande blanche il est a 6:1. */
+.hero__texte h1 span { display: inline-block; padding: 0 0.18em; margin-bottom: 0.1em; background: #fff; color: var(--primary-blue); border-radius: 0.2em; line-height: 1.25; }
 .hero__texte .hero__badges { justify-content: center; }
 .hero__texte .hero__lead { color: #fff; margin: 0 auto 20px; }
 /* La note Google garde un fond blanc : son logo est dessine pour. */
@@ -836,4 +839,10 @@
   .devis-section .devis-title { margin-bottom: 4px; }
   .devis-section .devis-header { margin-bottom: 14px; }
   .devis-section .dezinsect-form-container { padding-top: 16px; margin-top: 0; }
+}
+
+/* La bande ajoute de la largeur au segment insecable : le titre se reduit un
+   peu sur les petits ecrans pour que la virgule reste sur la meme ligne. */
+@media (max-width: 559px) {
+  .hero__texte h1 { font-size: min(1.75rem, calc((100vw - 40px) / 13.9)); }
 }
