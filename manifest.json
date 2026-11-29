@@ -7,12 +7,12 @@
   "theme_color": "#FFFFFF",
   "icons": [
     {
-      "src": "images/logo-icone.png",
+      "src": "images/logo-dezinsect.png",
       "sizes": "96x96",
       "type": "image/png"
     },
     {
-      "src": "images/icon-512.png",
+      "src": "images/logo-dezinsect-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"

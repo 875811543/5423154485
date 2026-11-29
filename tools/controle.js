@@ -857,7 +857,7 @@ const CONTROLES = [
     const tout = pages.map(lire).join('\n') + css
       + (fs.existsSync('manifest.json') ? lire('manifest.json') : '');
     return toutesLesImages()
-      .filter(f => !tout.includes(path.basename(f)) && !/favicon|icon-512/.test(f))
+      .filter(f => !tout.includes(path.basename(f)) && !/favicon|logo-dezinsect-512/.test(f))
       .map(f => 'jamais referencee : ' + f);
   }}
 

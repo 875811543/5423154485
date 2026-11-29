@@ -22,7 +22,7 @@
    ========================================================================== */
 "use strict";
 
-var VERSION = "ident-1";
+var VERSION = "ident-2";
 var CACHE = "dz-" + VERSION;
 
 /* La page et ses ressources propres. Les empreintes sont celles du HTML au
@@ -36,7 +36,7 @@ var PRECACHE = [
   "assets/js/identifier-nuisible.js",
   "assets/fonts/inter-latin-400-normal.woff2",
   "assets/fonts/poppins-latin-800-normal.woff2",
-  "images/logo-icone.png"
+  "images/logo-dezinsect.png"
 ];
 
 self.addEventListener("install", function (e) {
@@ -67,7 +67,7 @@ function concerne(url) {
   if (url.origin !== self.location.origin) { return false; }
   var p = url.pathname.replace(/^\/+/, "");
   if (p === "identifier-nuisible" || p === "identifier-nuisible.html") { return true; }
-  return /^assets\/(css|js|fonts)\//.test(p) || p === "images/logo-icone.png";
+  return /^assets\/(css|js|fonts)\//.test(p) || p === "images/logo-dezinsect.png";
 }
 
 self.addEventListener("fetch", function (e) {

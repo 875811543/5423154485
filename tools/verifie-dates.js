@@ -62,6 +62,8 @@ function contenuPropre(texte) {
     // La couleur de la barre du navigateur est partagee par toutes les pages,
     // comme l'en-tete : la changer ne date aucune page.
     .replace(/<meta name="theme-color"[^>]*>/, '')
+    // Les fichiers du logo et des icones sont partages eux aussi.
+    .replace(/images\/(?:logo-icone|logo-dezinsect-512|logo-dezinsect|icon-512|favicon-dezinsect|favicon)\.(?:png|webp|avif|ico)/g, 'images/LOGO')
     // La date de mise a jour elle-meme n'est pas du contenu : c'est ce qu'on
     // DIT du contenu. Sans cette ligne, poser la date sur une page la daterait
     // du jour ou on l'a posee, et non du jour ou son texte a change — le
