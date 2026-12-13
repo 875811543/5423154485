@@ -1060,7 +1060,7 @@ li > .ico:first-child {
   padding: 0;
   margin: 0;
 }
-.species-links a {
+.species-links li a {
   display: block;
   padding: 13px 16px;
   background: #fff;
@@ -1072,12 +1072,12 @@ li > .ico:first-child {
   font-size: 0.93rem;
   transition: background .16s ease, border-color .16s ease, transform .16s ease;
 }
-.species-links a:hover {
+.species-links li a:hover {
   background: #EDF2FF;
   border-color: #BDCDFF;
   transform: translateY(-1px);
 }
-.species-links a small {
+.species-links li a small {
   display: block;
   font-weight: 500;
   font-size: 0.8rem;
