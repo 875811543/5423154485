@@ -178,7 +178,7 @@
       if (typeof communeBloquante === "function" && communeBloquante()) return;
 
       submitBtn.disabled = true;
-      submitBtn.textContent = "Envoi en cours...";
+      submitBtn.textContent = "Envoi en cours…";
       if (errorBox) errorBox.style.display = "none";
 
       var payload = {};
@@ -337,6 +337,14 @@
         .then(function (d) { cacheCommune = d.communes; cachePages = d.pages || {}; return cacheCommune; })
         .catch(function () {
           degradeCommune = true;
+          // Sans la recherche de commune, le champ adresse redevient le seul
+          // endroit ou indiquer la commune : il passe alors en obligatoire.
+          var champAdresse = document.getElementById("adresse");
+          if (champAdresse) {
+            champAdresse.required = true;
+            var etiquette = document.querySelector('label[for="adresse"]');
+            if (etiquette) etiquette.textContent = "Commune et adresse de l'intervention *";
+          }
           message(widgetCommune.hasAttribute("data-consultation")
             ? "La recherche de commune est momentanement indisponible. Consultez la liste des communes ci-dessous."
             : "La recherche de commune est momentanement indisponible. Indiquez-la dans le champ adresse ci-dessous.");

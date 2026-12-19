@@ -171,10 +171,14 @@
 .form-group--consent { display: flex; align-items: flex-start; gap: 10px; }
 
 .form-group--consent input[type="checkbox"] {
-  margin-top: 4px;
-  width: auto;
+  margin-top: 1px;
+  width: 22px;
+  height: 22px;
   flex-shrink: 0;
+  accent-color: var(--primary-blue);
+  cursor: pointer;
 }
+.form-group--consent label { cursor: pointer; }
 
 .form-group--consent label {
   font-weight: 400;

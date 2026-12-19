@@ -2648,6 +2648,9 @@ body a.appel-devis:focus-visible {
 }
 .secteur__lien {
   margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   font-weight: 700;
   color: var(--primary-blue);
   text-decoration: none;
