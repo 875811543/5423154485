@@ -909,3 +909,8 @@
   .hero__cta { width: 100%; }
   .hero__texte .hero-confiance { justify-content: flex-start; gap: 8px 16px; font-size: 0.92rem; }
 }
+/* Telephone : texte d abord, photo apres le bouton devis (20/12/2026). */
+@media (max-width: 959px) {
+  .hero { padding-top: 28px; }
+  .hero__photo { order: 2; }
+}
