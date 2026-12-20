@@ -1705,6 +1705,8 @@ li > .ico:first-child {
   gap: 16px;
 }
 .card-grid-260--spaced { margin-top: 20px; }
+/* Galerie de 6 photos : toujours 3 colonnes sur grand ecran, pour 2 rangees pleines. */
+@media (min-width: 900px) { .card-grid-260--trois { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 /* Figure limitee en largeur, dans une colonne de texte. */
 .media-figure--narrow { max-width: 620px; }
