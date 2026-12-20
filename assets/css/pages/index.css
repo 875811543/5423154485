@@ -938,3 +938,19 @@
   .hero__photo2 img { height: 100%; aspect-ratio: auto; min-height: 200px; border-radius: 0; }
   .hero__photo2 figcaption { font-size: 0.7rem; padding: 4px 8px; }
 }
+
+/* Ordinateur : photo des cordonnets en fond, a droite, fondue dans le bleu
+   clair cote texte (20/12/2026). Telephone : inchange (texte puis 2 photos). */
+.hero__fond { display: none; }
+@media (min-width: 960px) {
+  .hero { position: relative; overflow: hidden; padding: 96px 0 104px; }
+  .hero__inner { position: static; grid-template-columns: minmax(0, 600px) 1fr; }
+  .hero__texte { position: relative; z-index: 1; }
+  .hero__visuel { display: none; }
+  .hero__fond { display: block; position: absolute; top: 0; bottom: 0; right: 0; left: 38%; margin: 0; z-index: 0; }
+  .hero__fond img { width: 100%; height: 100%; object-fit: cover; object-position: 45% 40%; display: block; }
+  .hero__fond::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(90deg, var(--surface-blue, #F3F6FF) 0%, rgba(243, 246, 255, 0.55) 22%, rgba(243, 246, 255, 0) 45%);
+  }
+}
