@@ -914,3 +914,27 @@
   .hero { padding-top: 28px; }
   .hero__photo { order: 2; }
 }
+
+/* Deux photos du chantier de Porto-Ota (20/12/2026) : termites en grand,
+   cordonnets en vignette qui chevauche le coin bas gauche. */
+.hero__visuel { position: relative; order: 2; min-width: 0; }
+.hero__visuel .hero__photo { order: 0; }
+.hero__visuel .hero__photo figcaption { left: auto; right: 16px; }
+.hero__photo2 {
+  position: absolute; left: -36px; bottom: -32px; width: 44%; margin: 0;
+  border-radius: 16px; overflow: hidden; background: #fff;
+  border: 5px solid #fff; box-shadow: 0 18px 36px -12px rgba(15, 23, 42, 0.35);
+}
+.hero__photo2 img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 11px; }
+.hero__photo2 figcaption {
+  position: absolute; left: 8px; bottom: 8px; padding: 4px 9px; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.94); color: var(--ink); font-size: 0.74rem; font-weight: 600;
+}
+@media (max-width: 959px) {
+  .hero__visuel { order: 2; display: grid; grid-template-columns: 1.35fr 1fr; gap: 10px; }
+  .hero__visuel .hero__photo { aspect-ratio: auto; height: 100%; max-height: none; min-height: 200px; }
+  .hero__visuel .hero__photo figcaption { left: 8px; right: auto; bottom: 8px; font-size: 0.7rem; padding: 4px 8px; }
+  .hero__photo2 { position: relative; left: auto; bottom: auto; width: 100%; border: 0; border-radius: 18px; box-shadow: 0 24px 48px -20px rgba(15, 23, 42, 0.35); }
+  .hero__photo2 img { height: 100%; aspect-ratio: auto; min-height: 200px; border-radius: 0; }
+  .hero__photo2 figcaption { font-size: 0.7rem; padding: 4px 8px; }
+}
