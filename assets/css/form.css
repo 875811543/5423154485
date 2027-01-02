@@ -92,12 +92,14 @@
     transition: background-color 0.2s, transform 0.1s, opacity 0.2s;
     box-shadow: 0 4px 10px rgba(26, 77, 251, 0.25);
   }
-  .form-submit-btn:hover {
-    background-color: #3363e0;
-    transform: translateY(-1px);
+  @media (hover: hover) {
+    .form-submit-btn:hover {
+      background-color: #3363e0;
+      transform: translateY(-1px);
+    }
   }
   .form-submit-btn:active {
-    transform: translateY(0);
+    transform: scale(0.97);
   }
   .form-submit-btn:disabled {
     opacity: 0.6;

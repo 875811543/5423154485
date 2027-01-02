@@ -657,14 +657,18 @@ body:has(.mobile-menu.is-open) .back-to-top { display: none; }
      flotte au-dessus d'un fond de sa propre couleur et y disparaissait. Le
      liseré le detache des deux fonds, clair comme bleu. */
   border: 2px solid #FFFFFF;
-  display: none;
+  display: flex;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: opacity .2s ease-out, transform .2s ease-out, visibility .2s;
   align-items: center;
   justify-content: center;
   cursor: pointer;
   box-shadow: 0 8px 20px rgba(15, 23, 42, 0.28);
   z-index: 90;
 }
-.back-to-top.is-visible { display: flex; }
+.back-to-top.is-visible { opacity: 1; visibility: visible; transform: none; }
 
 /* Les deux boutons flottants se chevauchaient : mesure a 360 px, le rond
    bleu du retour en haut (44 px, bottom 92) et la bulle WhatsApp (48 px,
@@ -832,7 +836,7 @@ body:has(.mobile-menu.is-open) .back-to-top { display: none; }
 .reveal-on-scroll {
   opacity: 0;
   transform: translateY(18px);
-  transition: opacity .6s ease, transform .6s ease;
+  transition: opacity .4s cubic-bezier(0.23, 1, 0.32, 1), transform .4s cubic-bezier(0.23, 1, 0.32, 1);
 }
 .reveal-on-scroll.is-visible {
   opacity: 1;
@@ -2836,4 +2840,33 @@ body a.appel-devis:focus-visible {
   html body li:not(#x) + li {
     margin-top: 0.5em;
   }
+}
+
+/* ==========================================================================
+   MOUVEMENT ET TOUCHER
+   En fin de fichier : doit passer devant les survols declares plus haut.
+   ========================================================================== */
+
+/* Ecran tactile : :hover reste colle au dernier element touche. */
+@media (hover: none) {
+  .service-card:hover, .feature-card:hover, .method-card:hover,
+  .species-card:hover, .derat-card:hover, .zone-card.linked:hover,
+  .photo-gallery figure:hover, .photo-gallery figure:hover img,
+  .btn-phone:hover, .btn-call:hover, .btn-devis:hover,
+  .sticky-call-btn:hover, .form-submit-btn:hover, .wa-float:hover { transform: none; }
+}
+
+/* Retour d'appui, au doigt comme a la souris. */
+body a.appel-devis, .btn-secondaire, .wa-float { transition: transform .16s ease-out; }
+.btn-phone:active, .btn-call:active, .btn-devis:active, .sticky-call-btn:active,
+.form-submit-btn:active, body a.appel-devis:active, .btn-secondaire:active,
+.wa-float:active { transform: scale(0.97); }
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Menu mobile : entree courte au lieu d'une apparition seche. */
+  .mobile-menu.is-open { animation: menu-entree .2s cubic-bezier(0.23, 1, 0.32, 1); }
+  @keyframes menu-entree { from { opacity: 0; transform: translateY(-8px); } }
+
+  /* Fondu entre deux pages ; ignore par les navigateurs qui ne le gerent pas. */
+  @view-transition { navigation: auto; }
 }

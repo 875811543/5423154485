@@ -92,18 +92,32 @@
   var revealTargets = document.querySelectorAll(revealSelectors.join(","));
 
   if (revealTargets.length && "IntersectionObserver" in window) {
-    revealTargets.forEach(function (el) { el.classList.add("reveal-on-scroll"); });
+    // Les classes sont retirees une fois l apparition finie : tant qu elles
+    // restent, leur transform et leur transition annulent le survol des cartes.
+    var finApparition = function (el) {
+      el.classList.remove("reveal-on-scroll", "is-visible");
+      el.style.transitionDelay = "";
+    };
 
     var io = new IntersectionObserver(function (entries) {
+      var rang = 0;
       entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
-          io.unobserve(entry.target);
-        }
+        if (!entry.isIntersecting) { return; }
+        var el = entry.target;
+        var delai = Math.min(rang++, 3) * 60;
+        el.style.transitionDelay = delai + "ms";
+        el.classList.add("is-visible");
+        io.unobserve(el);
+        window.setTimeout(function () { finApparition(el); }, delai + 450);
       });
     }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
 
-    revealTargets.forEach(function (el) { io.observe(el); });
+    // Ce qui est deja a l ecran n est jamais masque : pas de clignotement.
+    revealTargets.forEach(function (el) {
+      if (el.getBoundingClientRect().top < window.innerHeight) { return; }
+      el.classList.add("reveal-on-scroll");
+      io.observe(el);
+    });
   }
 
   // --- Carte Google chargee au clic (contact, zones-dintervention) ---
